@@ -3,7 +3,7 @@
 ชุดข้อมูล: `samnikolas/eeg-dataset` (`features_raw.csv`)
 วิธีติ๊ก: เปลี่ยน `- [ ]` เป็น `- [x]` เมื่อทำเสร็จ
 
-**สถานะล่าสุด:** เสร็จครบขั้นที่ 0–8 · เหลือขั้นที่ 9 (push ขึ้น GitHub) และกรอกชื่อ/รหัส/กลุ่มใน README
+**สถานะล่าสุด:** เสร็จครบขั้นที่ 0–9 · เหลือกรอกชื่อ/รหัส/กลุ่มใน README
 รันทั้งหมดด้วย `../.venv/bin/python k_cluster_run.py` (ประมาณ 30 วินาที)
 
 ---
@@ -90,7 +90,7 @@
 ## ขั้นที่ 9: ส่งงาน
 - [x] สร้าง `.gitignore` (ใส่ `.venv/`, PDF และไฟล์ข้อมูล) → ไฟล์ที่ไม่ต้องการจะไม่ถูก commit
 - [x] git init → commit (repo อยู่ที่ ~/ML, งานนี้อยู่ในโฟลเดอร์ ML-02-Clustering)
-- [ ] สร้าง repository บน GitHub แล้ว push → ลิงก์ repository สำหรับส่งอาจารย์
+- [x] สร้าง repository บน GitHub แล้ว push → https://github.com/Thathinon/Machine-Learning/tree/main/ML-02-Clustering
 
 ---
 
