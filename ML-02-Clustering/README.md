@@ -48,7 +48,6 @@ ML-02-Clustering/
 ├── tune_kmean.py         # Step 5: ปรับจูนพารามิเตอร์ K-Means -> results/tuning_*.csv
 ├── plot_result.py        # Step 6: อ่าน csv -> figures/*.png
 ├── requirements.txt      # Python packages
-├── TODO.md               # รายการงาน
 ├── results/              # ไฟล์ผลลัพธ์ .csv ทั้งหมด
 └── figures/              # รูป .png ทั้งหมด
 ```

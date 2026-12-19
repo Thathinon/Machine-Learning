@@ -14,3 +14,6 @@ __pycache__/
 # data: download with data.py instead of committing it
 features_raw.csv
 results/eeg_clean.csv
+
+# personal work checklist (kept locally)
+TODO.md
