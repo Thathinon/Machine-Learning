@@ -1,0 +1,12 @@
+# shared virtual environment for every lab
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# local shortcut (symlink) to ML-02-Clustering
+/ML-02
